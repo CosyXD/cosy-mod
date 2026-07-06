@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "cosy-mod",
+	"version": "${version}",
+	"name": "Cosy Mod",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"CosyXD"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/cosy-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.cosyxd.cosymod.CosyMod"
+		],
+		"fabric-datagen": [
+			"net.cosyxd.cosymod.CosyModDataGenerator"
+		],
+		"client": [
+			"net.cosyxd.cosymod.CosyModClient"
+		]
+	},
+	"mixins": [
+		"cosy-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
